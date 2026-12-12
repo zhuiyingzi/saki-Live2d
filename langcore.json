@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "name": {
+    "zh-CN": "绫濑沙季 · 盛夏海滩角色包",
+    "zh-TW": "綾瀨沙季 · 盛夏海灘角色包",
+    "en": "Saki Ayase · Summer Beach Character Pack",
+    "ja": "綾瀬沙季 · 真夏の海辺キャラパック",
+    "ko": "아야세 사키 · 한여름 해변 캐릭터 팩"
+  },
+  "description": "48-part zero-SDK WebGL2 Live2D character pack for Saki Ayase (Summer Beach) with 7-layer amethyst jelly eyes, 6-layer mouth, and Physics3 hair & pareo dynamics.",
+  "author": "zhuiyingzi",
+  "license": "CC-BY-NC-ND-4.0",
+  "characters": [
+    {
+      "pack": "characters/saki/pack.json"
+    }
+  ]
+}

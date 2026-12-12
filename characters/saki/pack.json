@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "id": "saki",
+  "accent": "#7C6AE6",
+  "assetBase": ".",
+  "rig": "rig.json",
+  "avatar": {
+    "candidates": ["avatar.png", "parts/face_base.png"],
+    "badgeStyle": "portrait"
+  },
+  "render": {
+    "bangsShadow": {
+      "alpha": 0.13,
+      "offsetY": 7.0
+    },
+    "eyeGaze": {
+      "irisX": 6.8,
+      "irisUpY": 4.5,
+      "irisDownY": 4.2,
+      "pupilX": 6.8,
+      "pupilUpY": 4.5,
+      "pupilDownY": 4.2,
+      "highlightMainX": 7.4,
+      "highlightMainY": 5.0,
+      "highlightSubX": 6.4,
+      "highlightSubY": 4.4
+    }
+  },
+  "license": "CC-BY-NC-ND-4.0",
+  "i18n": {
+    "zh-CN": {
+      "name": "绫濑沙季",
+      "studioTitle": "绫濑沙季 Studio",
+      "tagline": "盛夏海滩 · 48 件零 SDK 商用精模",
+      "featureHint": "香槟金双马尾、海沫薄纱裹裙与紫晶果冻眼全物理联动",
+      "keywords": "绫濑沙季 沙季 义妹生活 saki ayase gimai summer beach swimsuit 双马尾 星星眼 换角色 switch character"
+    },
+    "zh-TW": {
+      "name": "綾瀨沙季",
+      "studioTitle": "綾瀨沙季 Studio",
+      "tagline": "盛夏海灘 · 48 件零 SDK 商用精模",
+      "featureHint": "香檳金雙馬尾、海沫薄紗裹裙與紫晶果凍眼全物理聯動",
+      "keywords": "綾瀨沙季 沙季 義妹生活 saki ayase gimai summer beach swimsuit 雙馬尾 星星眼 換角色 switch character"
+    },
+    "en": {
+      "name": "Saki Ayase",
+      "studioTitle": "Saki Ayase Studio",
+      "tagline": "Summer Beach · 48-Part Zero-SDK Rig",
+      "featureHint": "Twin beaded blonde tails, sheer ocean-foam pareo & amethyst jelly eyes",
+      "keywords": "saki ayase gimai seikatsu summer beach swimsuit pareo twintails amethyst eyes switch character"
+    },
+    "ja": {
+      "name": "綾瀬沙季",
+      "studioTitle": "綾瀬沙季 Studio",
+      "tagline": "真夏の海辺 · 48パーツ精細モデル",
+      "featureHint": "パール付きツインテール・透けパレオ＆アメジスト瞳の物理連動",
+      "keywords": "綾瀬沙季 義妹生活 saki ayase 夏 海 パレオ ツインテール キャラ切替"
+    },
+    "ko": {
+      "name": "아야세 사키",
+      "studioTitle": "아야세 사키 Studio",
+      "tagline": "한여름 해변 · 48파츠 정밀 모델",
+      "featureHint": "진주 트윈테일·쉬어 파레오 스커트 및 자수정 눈동자 물리 연동",
+      "keywords": "아야세 사키 의매생활 saki ayase 여름 바다 파레오 트윈테일 캐릭터 전환"
+    }
+  }
+}
